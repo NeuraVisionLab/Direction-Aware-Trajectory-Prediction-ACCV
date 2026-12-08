@@ -4,4 +4,4 @@ Amirreza M. Shebly, Mohammad Sarhangzadeh, and Doruk Oner. ACCV 2026, oral prese
 
 [Paper on arXiv](https://arxiv.org/abs/2611.41838)
 
-The project website is maintained on the [website branch](../../tree/website).
+[Project website](https://neuravisionlab.com/Direction-Aware-Trajectory-Prediction-ACCV/) · [Website source](https://github.com/NeuraVisionLab/Direction-Aware-Trajectory-Prediction-ACCV/tree/website)
